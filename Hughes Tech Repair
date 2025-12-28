@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hughes Tech Repair</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Hughes Tech Repair</h1>
+  <p>Mobile Computer & Tech Repair You Can Trust</p>
+</header>
+
+<section class="hero">
+  <h2>Fast. Reliable. Mobile.</h2>
+  <p>
+    Hughes Tech Repair provides professional computer and tech repair services
+    at your home or office. No storefront. No hassle.
+  </p>
+  <a href="#contact" class="btn">Book a Service</a>
+</section>
+
+<section class="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>PC & Laptop Diagnostics</li>
+    <li>Virus & Malware Removal</li>
+    <li>Windows / OS Installation</li>
+    <li>SSD & RAM Upgrades</li>
+    <li>Custom PC Builds</li>
+    <li>Wi-Fi & Network Troubleshooting</li>
+    <li>Console Cleaning & Maintenance</li>
+  </ul>
+</section>
+
+<section class="pricing">
+  <h2>Pricing</h2>
+  <p>Flat-rate pricing — no surprises.</p>
+  <ul>
+    <li>Diagnostics: $50</li>
+    <li>Virus Removal: $100</li>
+    <li>OS Reinstall: $80</li>
+    <li>PC Build: $120</li>
+    <li>Mobile Service Fee: $25 (waived with repair)</li>
+  </ul>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Book a Repair</h2>
+  <p>
+    Call, text, or email to schedule a service.
+  </p>
+
+  <p><strong>Phone:</strong> (Your Number)</p>
+  <p><strong>Email:</strong> hughestechrepair@gmail.com</p>
+  <p><strong>Service Area:</strong> Local Mobile Service</p>
+</section>
+
+<footer>
+  <p>© 2025 Hughes Tech Repair. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
